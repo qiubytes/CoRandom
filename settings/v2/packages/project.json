@@ -2,8 +2,8 @@
   "__version__": "1.0.6",
   "general": {
     "designResolution": {
-      "width": 160,
-      "height": 160
+      "width": 180,
+      "height": 180
     }
   }
 }
